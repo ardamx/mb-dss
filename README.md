@@ -13,9 +13,9 @@ The language model never assigns a decision label. Every label in every output i
 
 This code and data accompany the following article.
 
-> İ. A. Çağlayan and M. Saran, "MB-DSS: An LLM-Enabled Decision Support Mechanism for Make-or-Buy Decisions in ERP Environments," *Sakarya University Journal of Computer and Information Sciences*, 2026. doi: TBA
+> A. Çağlayan and M. Saran, "MB-DSS: An LLM-Enabled Decision Support Mechanism for Make-or-Buy Decisions in ERP Environments," *Sakarya University Journal of Computer and Information Sciences*, 2026. doi: TBA
 
-ORCID: İhsan Arda Çağlayan 0009-0005-8520-3257, Murat Saran 0000-0002-8652-3392.
+ORCID: Arda Çağlayan 0009-0005-8520-3257, Murat Saran 0000-0002-8652-3392.
 Corresponding author: saran@cankaya.edu.tr
 
 ## Repository structure
@@ -283,4 +283,4 @@ TBA
 
 ## Contact
 
-İhsan Arda Çağlayan, Department of Computer Engineering, Çankaya University, Ankara, Türkiye.
+Arda Çağlayan, Department of Computer Engineering, Çankaya University, Ankara, Türkiye.
