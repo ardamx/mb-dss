@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.DS_Store
+logs/*.jsonl
+!logs/.gitkeep
+data/*.xlsx
+!data/.gitkeep
